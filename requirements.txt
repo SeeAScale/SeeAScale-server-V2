@@ -1,0 +1,19 @@
+# fastapi
+fastapi
+uvicorn
+python-multipart
+
+# env
+dotenv
+
+# crypto
+cryptography
+hashids
+pyjwt
+
+# db
+pymysql
+sqlalchemy
+
+# business
+pillow
